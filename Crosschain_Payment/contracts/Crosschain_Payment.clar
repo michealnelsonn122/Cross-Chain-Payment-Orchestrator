@@ -336,7 +336,6 @@
         })
         
         (ok true)))
-
 ;; Withdraw funds from user balance
 (define-public (withdraw (amount uint))
     (let ((current-balance (default-to u0 (map-get? user-balances tx-sender))))
