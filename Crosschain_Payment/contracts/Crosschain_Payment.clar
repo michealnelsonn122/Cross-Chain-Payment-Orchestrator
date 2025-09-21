@@ -318,7 +318,6 @@
         })
         
         (ok true)))
-
 ;; Deposit funds to user balance
 (define-public (deposit (amount uint))
     (let ((current-balance (default-to u0 (map-get? user-balances tx-sender))))
