@@ -84,7 +84,6 @@
         current-id))
 
 ;; Public Functions
-
 ;; Initialize cross-chain payment
 (define-public (initiate-payment 
     (recipient principal)
