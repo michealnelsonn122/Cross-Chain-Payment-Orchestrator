@@ -156,7 +156,6 @@
     })
     
     (ok true)))
-
 ;; Submit proof of cross-chain execution
 (define-public (submit-completion-proof 
     (payment-id uint) 
