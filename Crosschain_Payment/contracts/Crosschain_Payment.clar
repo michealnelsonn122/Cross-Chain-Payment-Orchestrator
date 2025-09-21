@@ -249,7 +249,6 @@
     })
     
     (ok true)))
-
 ;; Dispute a payment
 (define-public (dispute-payment 
     (payment-id uint) 
