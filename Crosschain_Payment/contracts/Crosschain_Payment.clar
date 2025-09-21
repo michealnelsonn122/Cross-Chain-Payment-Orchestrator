@@ -210,7 +210,6 @@
         })
         
         (ok true))))
-
 ;; Refund expired payment
 (define-public (refund-payment (payment-id uint))
     (let ((payment (unwrap! (map-get? payments payment-id) err-not-found))
