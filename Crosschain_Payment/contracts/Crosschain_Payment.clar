@@ -291,7 +291,6 @@
     })
     
     (ok true)))
-
 ;; Register as a relayer
 (define-public (register-relayer (stake-amount uint))
     (begin
