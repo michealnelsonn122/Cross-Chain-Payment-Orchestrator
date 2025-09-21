@@ -395,7 +395,6 @@
         (var-set contract-paused paused)
         (print { event: "contract-pause-toggled", paused: paused })
         (ok true)))
-
 ;; Update minimum escrow amount
 (define-public (set-min-escrow-amount (amount uint))
     (begin
