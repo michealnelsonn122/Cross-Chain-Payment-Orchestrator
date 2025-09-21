@@ -388,7 +388,6 @@
     })
 
 ;; Admin functions (owner only)
-
 ;; Pause/unpause contract
 (define-public (set-contract-paused (paused bool))
     (begin
