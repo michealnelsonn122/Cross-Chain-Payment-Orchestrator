@@ -131,7 +131,6 @@
     })
     
     (ok payment-id)))
-
 ;; Relayer claims payment for execution
 (define-public (claim-payment (payment-id uint))
     (let ((payment (unwrap! (map-get? payments payment-id) err-not-found))
