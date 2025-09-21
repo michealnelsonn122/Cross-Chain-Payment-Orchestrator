@@ -77,7 +77,6 @@
     (match (map-get? payments payment-id)
         payment (> (get-current-timestamp) (get expires-at payment))
         false))
-
 ;; Get next payment ID
 (define-private (get-next-payment-id)
     (let ((current-id (var-get payment-counter)))
